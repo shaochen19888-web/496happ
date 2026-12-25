@@ -164,7 +164,7 @@
             </section>
         </main>
 
-        <!-- 页脚 -->
+                   <!-- 页脚 -->
         <footer class="bg-[#f3f5f8] text-center py-5 px-4 text-xs text-gray-400 border-t border-gray-200/60 space-y-1.5">
             <p class="text-gray-500 font-semibold tracking-wide">496H.APP导航 · 简约实用的上网主页</p>
             <p>
@@ -209,8 +209,8 @@
                     <div class="text-[#9e3a00] text-xs mt-0.5 mb-3">扫码或复制链接直达 · 客服 @ws5986789</div>
 
                     <div class="bg-white rounded-xl p-3 inline-flex flex-col items-center shadow-md">
-                        <canvas id="shareQrCanvas" width="220" height="220" aria-label="分享二维码"
-                                class="w-40 h-40 rounded-lg block"></canvas>
+                        <img id="shareQrImg" src="./https___496h.app_.png" alt="分享二维码"
+                             class="w-40 h-40 object-contain rounded-lg block">
                         <span class="text-[11px] text-gray-500 mt-1.5">可使用微信 / 浏览器 / 相机扫码</span>
                     </div>
 
@@ -256,6 +256,7 @@
         const SHARE_CONFIG = {
             title: "496H.APP导航 - 496H.APP",
             url: "https://496H.APP/",
+            qrImage: "./https___496h.app_.png",
             // 25x25 矩阵编码（含三个标准回字定位符与定时线，可直接渲染为高清二维码）
             qrMatrix: [
                 "1111111011011010101111111",
@@ -285,6 +286,7 @@
                 "1111111010110110101101101"
             ]
         };
+
 
         const PORTAL_BUTTONS = [
             { name: "资讯入口①", url: "https://20.205.124.2:8111/app/#496HAPP" },
